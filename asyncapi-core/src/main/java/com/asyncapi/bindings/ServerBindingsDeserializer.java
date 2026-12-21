@@ -14,6 +14,7 @@ import com.asyncapi.bindings.mqtt5.MQTT5ServerBinding;
 import com.asyncapi.bindings.nats.NATSServerBinding;
 import com.asyncapi.bindings.pulsar.PulsarServerBinding;
 import com.asyncapi.bindings.redis.RedisServerBinding;
+import com.asyncapi.bindings.ros2.ROS2ServerBinding;
 import com.asyncapi.bindings.sns.SNSServerBinding;
 import com.asyncapi.bindings.solace.SolaceServerBinding;
 import com.asyncapi.bindings.sqs.SQSServerBinding;
@@ -56,6 +57,7 @@ public class ServerBindingsDeserializer extends BindingsMapDeserializer {
                 case "nats": return jsonParser.readValueAs(NATSServerBinding.class);
                 case "pulsar": return jsonParser.readValueAs(PulsarServerBinding.class);
                 case "redis": return jsonParser.readValueAs(RedisServerBinding.class);
+                case "ros2": return jsonParser.readValueAs(ROS2ServerBinding.class);
                 case "sns": return jsonParser.readValueAs(SNSServerBinding.class);
                 case "solace": return jsonParser.readValueAs(SolaceServerBinding.class);
                 case "sqs": return jsonParser.readValueAs(SQSServerBinding.class);

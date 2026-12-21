@@ -1,0 +1,10 @@
+{
+  "bindingVersion" : "0.1.0",
+  "rmwImplementation" : "rmw_fastrtps_cpp",
+  "domainId" : 0,
+  "x-number" : 0,
+  "x-string" : "",
+  "x-object" : {
+    "property" : { }
+  }
+}

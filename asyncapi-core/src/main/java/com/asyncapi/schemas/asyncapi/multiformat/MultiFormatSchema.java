@@ -70,7 +70,10 @@ import org.jetbrains.annotations.NotNull;
                 "application/vnd.aai.asyncapi+yaml;version=2.6.0",
                 "application/vnd.aai.asyncapi;version=3.0.0",
                 "application/vnd.aai.asyncapi+json;version=3.0.0",
-                "application/vnd.aai.asyncapi+yaml;version=3.0.0"
+                "application/vnd.aai.asyncapi+yaml;version=3.0.0",
+                "application/vnd.aai.asyncapi;version=3.1.0",
+                "application/vnd.aai.asyncapi+json;version=3.1.0",
+                "application/vnd.aai.asyncapi+yaml;version=3.1.0"
         }),
         @JsonSubTypes.Type(value = AvroFormatSchema.class, names = {
                 "application/vnd.apache.avro;version=1.9.0",

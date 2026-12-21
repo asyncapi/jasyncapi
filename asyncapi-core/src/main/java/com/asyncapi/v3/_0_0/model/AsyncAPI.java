@@ -21,6 +21,8 @@ import java.util.Map;
 /**
  * This is the root document object for the API specification.
  * It combines resource listing and API declaration together into one document.
+ * <p>
+ * Is used for AsyncAPI 3.1.0 too, because 3.1.0 has the same structure as 3.0.0 and only adds ROS 2 bindings.
  *
  * @version 3.0.0
  * @see <a href="https://www.asyncapi.com/docs/reference/specification/v3.0.0#A2SObject">AsyncAPI</a>

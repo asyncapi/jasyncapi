@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Support for AsyncAPI 3.1.0: documents are read with the AsyncAPI 3.0.0 model, since 3.1.0 adds no structural changes
+- ROS 2 bindings 0.1.0
+- AsyncAPI Multi Format Schema with `application/vnd.aai.asyncapi;version=3.1.0`, `application/vnd.aai.asyncapi+json;version=3.1.0` and `application/vnd.aai.asyncapi+yaml;version=3.1.0` schema formats
+
 ## [1.0.0-RC4] - 2025-04-30
 
 ### Added

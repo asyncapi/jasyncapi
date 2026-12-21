@@ -48,6 +48,10 @@ class MultiFormatSchemaTest {
         inner class V3_0_0: AsyncAPIFormatSchemaV3_0_0Test()
 
         @Nested
+        @DisplayName("3.1.0")
+        inner class V3_1_0: AsyncAPIFormatSchemaV3_1_0Test()
+
+        @Nested
         @DisplayName("MultiFormatSchema with empty schemaFormat is AsyncAPI Schema")
         inner class EmptySchemaFormat: EmptySchemaFormatTest()
 
