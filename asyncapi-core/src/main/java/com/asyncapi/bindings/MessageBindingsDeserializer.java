@@ -14,6 +14,7 @@ import com.asyncapi.bindings.mqtt5.MQTT5MessageBinding;
 import com.asyncapi.bindings.nats.NATSMessageBinding;
 import com.asyncapi.bindings.pulsar.PulsarMessageBinding;
 import com.asyncapi.bindings.redis.RedisMessageBinding;
+import com.asyncapi.bindings.ros2.ROS2MessageBinding;
 import com.asyncapi.bindings.sns.SNSMessageBinding;
 import com.asyncapi.bindings.solace.SolaceMessageBinding;
 import com.asyncapi.bindings.sqs.SQSMessageBinding;
@@ -55,6 +56,7 @@ public class MessageBindingsDeserializer extends BindingsMapDeserializer {
                 case "nats": return jsonParser.readValueAs(NATSMessageBinding.class);
                 case "pulsar": return jsonParser.readValueAs(PulsarMessageBinding.class);
                 case "redis": return jsonParser.readValueAs(RedisMessageBinding.class);
+                case "ros2": return jsonParser.readValueAs(ROS2MessageBinding.class);
                 case "sns": return jsonParser.readValueAs(SNSMessageBinding.class);
                 case "solace": return jsonParser.readValueAs(SolaceMessageBinding.class);
                 case "sqs": return jsonParser.readValueAs(SQSMessageBinding.class);

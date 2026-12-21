@@ -1,0 +1,108 @@
+asyncapi: 3.1.0
+info:
+  title: Turtlesim example for ROS 2
+  version: 1.0.0
+servers:
+  ros2:
+    host: none
+    protocol: ros2
+    protocolVersion: jazzy
+    bindings:
+      ros2:
+        rmwImplementation: rmw_fastrtps_cpp
+        domainId: 0
+channels:
+  CmdVel:
+    address: /turtle1/cmd_vel
+    messages:
+      Twist:
+        $ref: '#/components/messages/Twist'
+  SetPenRequest:
+    address: /turtle1/set_pen
+    messages:
+      SetPenRequest:
+        $ref: '#/components/messages/SetPenRequest'
+  SetPenReply:
+    address: null
+    messages:
+      SetPenReply:
+        $ref: '#/components/messages/SetPenReply'
+operations:
+  CmdVel:
+    action: receive
+    channel:
+      $ref: '#/channels/CmdVel'
+    bindings:
+      ros2:
+        role: subscriber
+        node: /turtlesim
+        qosPolicies:
+          history: unknown
+          reliability: reliable
+          durability: volatile
+          lifespan: -1
+          deadline: -1
+          liveliness: automatic
+          leaseDuration: -1
+  SetPen:
+    action: receive
+    channel:
+      $ref: '#/channels/SetPenRequest'
+    reply:
+      channel:
+        $ref: '#/channels/SetPenReply'
+    bindings:
+      ros2:
+        role: service_server
+        node: /turtlesim
+components:
+  messages:
+    Twist:
+      tags:
+        - name: msg
+      payload:
+        type: object
+        properties:
+          linear:
+            $ref: '#/components/schemas/Vector3'
+          angular:
+            $ref: '#/components/schemas/Vector3'
+    SetPenRequest:
+      tags:
+        - name: srv
+      payload:
+        type: object
+        properties:
+          r:
+            type: integer
+            format: uint8
+          g:
+            type: integer
+            format: uint8
+          b:
+            type: integer
+            format: uint8
+          width:
+            type: integer
+            format: uint8
+          'off':
+            type: integer
+            format: uint8
+    SetPenReply:
+      tags:
+        - name: srv
+      payload:
+        type: object
+  schemas:
+    Vector3:
+      type: object
+      properties:
+        x:
+          type: number
+          format: double
+        y:
+          type: number
+          format: double
+        z:
+          type: number
+          format: double

@@ -13,7 +13,7 @@ Hints:
 - If you are working with AsyncAPI specification in JetBrains IDE, check out our [AsyncAPI - IDEA plugin](https://github.com/asyncapi/jasyncapi-idea-plugin)
 - If you are working with AsyncAPI specification in VSCode, check out our [AsyncAPI - VSCode plugin](https://github.com/asyncapi/vs-asyncapi-preview)
 
-### Implemented AsyncAPI versions (3/8)
+### Implemented AsyncAPI versions (4/9)
 
 | Version | Implementation status |
 |---------|-----------------------|
@@ -25,12 +25,13 @@ Hints:
 | 2.5.0   | ❌                     |
 | 2.6.0   | ✅                     |
 | 3.0.0   | ✅                     |
+| 3.1.0   | ✅                     |
 
 ### Implemented AsyncAPI schemas (5/7)
 
 | Protocol                     | Versions                                                    |
 |------------------------------|-------------------------------------------------------------|
-| AsyncAPI Multi Format Schema | 3.0.0                                                       |
+| AsyncAPI Multi Format Schema | 3.0.0, 3.1.0                                                |
 | AsyncAPI Schema              | unified version                                             |
 | Avro Schema                  | 1.9.0, 1.9.1, 1.9.2, 1.10.0, 1.10.1, 1.10.2, 1.11.0, 1.11.1 |
 | Json Schema                  | Draft-07                                                    |
@@ -38,7 +39,7 @@ Hints:
 | RAML 1.0 Schema              | ❌                                                           |
 | Protocol Buffers             | ❌                                                           |
 
-### Implemented AsyncAPI bindings (19/19)
+### Implemented AsyncAPI bindings (20/20)
 
 | Protocol             | Versions                          |
 |----------------------|-----------------------------------|
@@ -56,6 +57,7 @@ Hints:
 | NATS                 | 0.1.0                             |
 | Apache Pulsar        | 0.1.0                             |
 | Redis                | 0.1.0                             |
+| ROS 2                | 0.1.0                             |
 | Amazon SNS           | 0.1.0                             |
 | Solace               | 0.1.0, 0.2.0, 0.3.0, 0.4.0        |
 | Amazon SQS           | 0.1.0, 0.2.0                      |

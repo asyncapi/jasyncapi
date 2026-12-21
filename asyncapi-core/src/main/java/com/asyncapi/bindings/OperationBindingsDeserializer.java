@@ -14,6 +14,7 @@ import com.asyncapi.bindings.mqtt5.MQTT5OperationBinding;
 import com.asyncapi.bindings.nats.NATSOperationBinding;
 import com.asyncapi.bindings.pulsar.PulsarOperationBinding;
 import com.asyncapi.bindings.redis.RedisOperationBinding;
+import com.asyncapi.bindings.ros2.ROS2OperationBinding;
 import com.asyncapi.bindings.sns.SNSOperationBinding;
 import com.asyncapi.bindings.solace.SolaceOperationBinding;
 import com.asyncapi.bindings.sqs.SQSOperationBinding;
@@ -55,6 +56,7 @@ public class OperationBindingsDeserializer extends BindingsMapDeserializer {
                 case "nats": return jsonParser.readValueAs(NATSOperationBinding.class);
                 case "pulsar": return jsonParser.readValueAs(PulsarOperationBinding.class);
                 case "redis": return jsonParser.readValueAs(RedisOperationBinding.class);
+                case "ros2": return jsonParser.readValueAs(ROS2OperationBinding.class);
                 case "sns": return jsonParser.readValueAs(SNSOperationBinding.class);
                 case "solace": return jsonParser.readValueAs(SolaceOperationBinding.class);
                 case "sqs": return jsonParser.readValueAs(SQSOperationBinding.class);

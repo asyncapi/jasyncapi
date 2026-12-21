@@ -1,0 +1,4 @@
+{
+  "rmwImplementation": "rmw_fastrtps_cpp",
+  "domainId": 0
+}

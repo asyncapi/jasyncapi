@@ -1,0 +1,14 @@
+{
+  "role": "subscriber",
+  "node": "/turtlesim",
+  "qosPolicies": {
+    "reliability": "reliable",
+    "history": "unknown",
+    "durability": "volatile",
+    "lifespan": -1,
+    "deadline": -1,
+    "liveliness": "automatic",
+    "leaseDuration": -1
+  },
+  "bindingVersion": "0.996.0"
+}

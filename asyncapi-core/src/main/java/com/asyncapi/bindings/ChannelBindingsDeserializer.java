@@ -14,6 +14,7 @@ import com.asyncapi.bindings.mqtt5.MQTT5ChannelBinding;
 import com.asyncapi.bindings.nats.NATSChannelBinding;
 import com.asyncapi.bindings.pulsar.PulsarChannelBinding;
 import com.asyncapi.bindings.redis.RedisChannelBinding;
+import com.asyncapi.bindings.ros2.ROS2ChannelBinding;
 import com.asyncapi.bindings.sns.SNSChannelBinding;
 import com.asyncapi.bindings.solace.SolaceChannelBinding;
 import com.asyncapi.bindings.sqs.SQSChannelBinding;
@@ -55,6 +56,7 @@ public class ChannelBindingsDeserializer extends BindingsMapDeserializer {
                 case "nats": return jsonParser.readValueAs(NATSChannelBinding.class);
                 case "pulsar": return jsonParser.readValueAs(PulsarChannelBinding.class);
                 case "redis": return jsonParser.readValueAs(RedisChannelBinding.class);
+                case "ros2": return jsonParser.readValueAs(ROS2ChannelBinding.class);
                 case "sns": return jsonParser.readValueAs(SNSChannelBinding.class);
                 case "solace": return jsonParser.readValueAs(SolaceChannelBinding.class);
                 case "sqs": return jsonParser.readValueAs(SQSChannelBinding.class);
